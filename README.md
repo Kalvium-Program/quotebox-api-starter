@@ -4,12 +4,12 @@ Starter for **Mini Project: QuoteBox API | Build & Ship**. Build a small Express
 
 ## Get started
 
-1. On GitHub, choose **Use this template → Create a new repository**. Create `quotebox-api` under your account and leave **Include all branches** off.
-2. On your copy, choose **Code → HTTPS** and copy the clone URL. Clone it, open its folder, and create a branch called `build-quotebox`:
+1. On GitHub, choose **Fork** and create the fork under your account. Keep the default repository name, `quotebox-api-starter`.
+2. On your fork, choose **Code → HTTPS** and copy its URL. Clone it, open its folder, and create a branch called `build-quotebox`:
 
    ```bash
-   git clone <URL-from-your-copy>
-   cd quotebox-api
+   git clone <URL-from-your-fork>
+   cd quotebox-api-starter
    git switch -c build-quotebox
    ```
 
@@ -61,6 +61,8 @@ Quotes disappear when the server restarts. There is no database.
 - [ ] Run `npm run typecheck`.
 - [ ] Update this README to describe the finished API, how to run it, and how to open and use your collection.
 - [ ] Fill in the AI review note below using your own results.
+
+Push `build-quotebox` to your fork. Open a pull request with **your fork** as the base repository, **`main`** as the base branch, and **`build-quotebox`** as the compare branch. Leave it open and submit its URL. Do not send the pull request to the original Kalvium repository.
 
 ## AI review note
 
